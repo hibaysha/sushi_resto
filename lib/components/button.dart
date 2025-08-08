@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:sushi_resto/theme/colors.dart';
 
 class MyButton extends StatelessWidget {
   final String text;
@@ -12,7 +13,7 @@ class MyButton extends StatelessWidget {
       onTap: onTap,
       child: Container(
         decoration: BoxDecoration(
-          color: const Color.fromARGB(212, 135, 81, 77),
+          color: secondary,
           borderRadius: BorderRadius.circular(40),
         ),
         padding: EdgeInsets.all(20),

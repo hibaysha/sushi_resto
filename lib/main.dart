@@ -1,9 +1,14 @@
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
+import 'package:sushi_resto/molels/shop.dart';
+import 'package:sushi_resto/pages/cart_pages.dart';
 import 'package:sushi_resto/pages/homepage.dart';
 import 'package:sushi_resto/pages/menu_page.dart';
 
 void main() {
-  runApp(const MyApp());
+  runApp(
+    ChangeNotifierProvider(create: (context) => Shop(), child: const MyApp()),
+  );
 }
 
 class MyApp extends StatelessWidget {
@@ -17,6 +22,7 @@ class MyApp extends StatelessWidget {
       routes: {
         '/homepage': (context) => Homepage(),
         '/menupage': (context) => MenuPage(),
+        '/cartpage': (context) => CartPage(),
       },
     );
   }
